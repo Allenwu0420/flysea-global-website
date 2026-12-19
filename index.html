@@ -477,6 +477,20 @@ a.product-card:hover {
   display: none;
 }
   
+  
+    /* FLYSEA GLOBAL social media */
+    #flysea-social { box-sizing:border-box; max-width:1100px; margin:48px auto; padding:42px 24px; text-align:center; color:#11274b; background:#f5f7fa; border:1px solid #e4e9f0; border-radius:16px; }
+    #flysea-social h2 { font-size:clamp(25px,4vw,36px); margin:0 0 10px; color:#11274b; }
+    #flysea-social p { margin:0 0 26px; color:#506078; font-size:15px; line-height:1.6; }
+    #flysea-social .fg-social-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; max-width:780px; margin:auto; }
+    #flysea-social .fg-social-card { display:flex; flex-direction:column; align-items:center; gap:10px; padding:22px 12px; background:white; border:1px solid #e0e6ee; border-radius:12px; text-decoration:none; color:#11274b; transition:transform .2s,box-shadow .2s; }
+    #flysea-social .fg-social-card:hover, #flysea-social .fg-social-card:focus-visible { transform:translateY(-3px); box-shadow:0 8px 22px #11274b18; }
+    #flysea-social strong { font-size:19px; }
+    #flysea-social img { display:block; width:136px; height:136px; max-width:100%; object-fit:contain; }
+    #flysea-social span { font-size:14px; }
+    #flysea-social .fg-social-action { font-weight:700; color:#11274b; font-size:13px; margin-top:5px; }
+    @media(max-width:600px) { #flysea-social .fg-social-grid { grid-template-columns:1fr; } #flysea-social { padding:30px 16px; margin:24px 12px; } }
+
   </style>
 </head>
 
@@ -1133,6 +1147,32 @@ a.product-card:hover {
         United States
       </p>
     </div>
+  </div>
+</section>
+
+<!-- FLYSEA GLOBAL social media -->
+<section id="flysea-social" aria-labelledby="flysea-social-title">
+  <h2 id="flysea-social-title">Connect with FLYSEA GLOBAL</h2>
+  <p>Follow our official channels for company news, product updates and business inquiries.</p>
+  <div class="fg-social-grid">
+    <a class="fg-social-card" href="https://www.instagram.com/flysea.lighters/" target="_blank" rel="noopener noreferrer">
+      <strong>Instagram</strong>
+      <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAbwAAAG8AQAAAACNyy1yAAACfUlEQVR4nO2cQY7kIAxFv0e9hxvM/Y9VN4ATeBY2BqojdU9qpmiSj2pBKD8llizH2CaiODXqr3McQJAgQYIECRIkSJDgX4MSIwNVYsUmzwJLH5Xg3cGkNuxKRFRVCwD44iywpY4ErwIOPhNI6vMqqL4+CeypI8GdwY/DVQUUEABJJR2mtTbSkeCVQYtMtbRgNf/3OxIk+NXofjW8pwBacxeporPAa3ckSPDkmHdMQNLj3yCgqlo20pHgNUD3q6PPVHjaSqvYBM9O9ZU7EiR4crhfTaoFWtyvRsIq1rW4pA/6VYLvBlu8Gv6zilZBKhhTAYAkRc0KSCqLHpXgzcEWA9QMQNpvevWbiQIm0IKBjXQkeA2wvdktALDL0v4q8F1V0pgzBiC4COzxal9Krbpa/DIWzWJpqwRX+tWh6G+Tp00W91YEV4M9vzqGAWjGGeY6ZQZoqwTXgWM4iipaEL0r3riSXaxFs/vpSPAiYGusktwDVDNafQgAfcgU0+6oI8G9wSFeHTpUe05Ap8UhKthIR4KXAiVDH0Pbf1IPA1qi1RaHy/10JLg52PsBpE0Q5SqzzJqRCvsBCK4Gh/xq66eKdGu88V009TiBMQDBt4Nz1jRC07DSVrHq9QLGqwSXguMx1Uhb+UgK5qwI/hxwSAJIhmSIyLix0uK5Vp65JrgI7GdYBPBWQGu0BiSp2AEWM1rvBnzxjgQJnhsH51i9/S+VOM1qbavSbPi1OxIk+M9Ar7d6wkqigAUM3w34GY9K8E7gwTlWYC4B1FZdTSXOtG6lI8FrgVX6B6x+e2OV7aQ8vzpa79pHJXhTUD4VpL43+K1gggQJEiRIkCBBgu8A/wD9BdeLy30p+AAAAABJRU5ErkJggg==" width="136" height="136" loading="lazy" alt="Scan to follow FLYSEA GLOBAL on Instagram">
+      <span>@flysea.lighters</span>
+      <span class="fg-social-action">Follow on Instagram &#8599;</span>
+    </a>
+    <a class="fg-social-card" href="https://www.facebook.com/share/1HaAhYbohb/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">
+      <strong>Facebook</strong>
+      <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAewAAAHsAQAAAAA4UaPNAAADCklEQVR4nO2dYW7kIAyFn1f9DzfY+x+rN4ATvP1hMJCJVtttOlOah0YzKeETQfJ4XmyTGvGJVn99hgaECxcuXLhw4cKFCxd+AW7RMswMgB9YhmWgGqodhl04u3DhT8Tf2mcq/mkAAdSMdmCshkQkWirzsCtmFy78+fhbHBm65ddMgNUImPdX4+OwC2YXLvz5+NtjlyW2F8Aw8prPoppbr134PfETmwfgft79+V8D+FuvXfg98WHzs21bKsPJ+6nEx2Gvvnjhwj+B1xaPGWcSLaPdvWZEAGcd9j0uXrjwD7Tm548Cxm9ae4iyRW9OdM7Waxd+TxwkSSK1d6D59vYCyKOlx3iWrdcu/J54t3lvaRyztB5/sYAFJL3fKdm88K1xknw3y5PnL93yAU+8+nt0fp+LFy7831v32AgHvugcH1MQsmdp8vPC98OxGjExu/Gw8NL+bAq/SNsI3xef9HyKO1OEekd4/rlzfBe2Xrvwe+Krny9Dw6Bb+3xj28bLzwvfGG/xeetlYwRYs0fj4RUIvdjSYuSQ+luvXfitcRagmv1my7F6+tUMAN9b5XzoeeVhhe+MLzmp0C1z0CZE/jgYnVuvXfg98V57UI01+7F1ScO+c8R61YGF+LlmduHCX4lbHplWz0y1DYC1q505UH/17MKFPwsfscoRpSkARmQyIpmheSads/Xahd8TH3oeB/sHmv1Psco5aC+bF74nPuLzY1fIodgmjeTsOCWbF74rPtk8sORby1Rj0907sMZ5ZPPC98N7TqpHaXz3d/Pt0Tke7gFb9oNvvXbh98SnfVLdzhEp1z6INbNm3xJugCkPK3xjfN0zAkTo5lBpdtg5JT0vfFv87Dlm8TSnxFnVoP0cFHSf/+qLFy78P9rJc8wMQCJ6Wjaqy8Z+cGkb4T8LJ+kVZa26LIMkqg2R85WzCxf+ArxaFFUOC08MP/+1swsX/rX4+XPMAMDr5Hv9vH8Rrp5duPDn42dxGyw5qSUb24uKlZMSvi1uj777A03/Q024cOHChQsXLly48FfifwD96oSp62dIhAAAAABJRU5ErkJggg==" width="136" height="136" loading="lazy" alt="Scan to follow FLYSEA GLOBAL on Facebook">
+      <span>FLYSEA GLOBAL</span>
+      <span class="fg-social-action">Follow on Facebook &#8599;</span>
+    </a>
+    <a class="fg-social-card" href="https://www.tiktok.com/@flyseaglobal" target="_blank" rel="noopener noreferrer">
+      <strong>TikTok</strong>
+      <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAbwAAAG8AQAAAACNyy1yAAACjElEQVR4nO2cXY4jIQyEy6t5NzfI/Y81N4AT1D7Y/HQ20m4m0bDdUzwkhPCJRrIKbEwb8aXSfn2NAwQKFChQoECBAgUKfBq0UQrMDM2swApGZe2w91EF/lTwI7+9xrcBbCXq4XaxGY8dXhtRoMBXwamZTjjRDM0A2I3Rvojqe0YUKPCZ8vFnk3k1r/BqTgMQuvq2EQUKfCsYotosNfYbRhQo8C9l6upqkQTQCryuuno02RPNUeC1wJZefvyyArt123RmQGDpcMo5Cjw3mLp6v8yHljZDMzZ70OFMcxR4DRAkScLzM1uj4mQFybVz9GQ90RwFXgOcthr2yZqNYajRHo1ZZKsC94BLzKoZ+1lAuFTjnwxeeYXOAgRuA1NXh7RmqRirf9Sn6kpXBe4Bu662wgyoVls8qThvjZZj5OpEcxR4DXDuAWJxZzO2Ys7RkvWItQKWiQEnmqPAa4DHOADmWj92AodogCsOIHAXOOOr5pWtcPhWXVHZDE7zmhHXbY8q8IeDB11dQ6n57+phMQVWuipwO2hm63LPipElmDnYgHKtBW4CZ8wqd6fAWo+f6KcD2q8K3AcucQCnOdFK9/TBVmLvOqJV1H5V4DYwbXUcVGUlDqoAhNs16rP9RHMUeA3wPs+qH7Om3YbS5ulq19vXRhQo8CXw/ppqT1kZu9Zxp/VdIwoU+GR5dI8VQEZcifVOq1fFVwX+D+AQ1SGx0c6alwLCULvSnnKOAi8GzrTVT7Mb7bakXTkVXxW4CXxw5xqHPKvlNmvfD7w2okCBXyuP77ECSwjLq/U8K05zPdEcBV4DHPmrx1sA4Wp5RSvjTUHhfyl/VeAm8OE7Vf6h6F3BAgUKFChQoECBAr8D/A03bXlb6qwq3wAAAABJRU5ErkJggg==" width="136" height="136" loading="lazy" alt="Scan to follow FLYSEA GLOBAL on TikTok">
+      <span>@flyseaglobal</span>
+      <span class="fg-social-action">Follow on TikTok &#8599;</span>
+    </a>
   </div>
 </section>
 
