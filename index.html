@@ -582,6 +582,44 @@ a.product-card:hover {
       .hero.hero-crisp .hero-reference-mobile-photo { background-image:url('images/flysea-reference-hero.webp?v=2170ee5'); }
     }
 
+  
+    /* Wholesale price guarantee — native text for high-DPI displays. */
+    .hero.hero-crisp .hero-guarantee {
+      margin: 24px 0 28px;
+      padding-left: 16px;
+      border-left: 2px solid #e4ba7e;
+      color: #fff9f4;
+    }
+    .hero.hero-crisp .hero-guarantee-title {
+      font-size: clamp(27px, 5.4vw, 40px);
+      font-weight: 800; line-height: 1.05; letter-spacing: .025em;
+      color: #ffe4ae;
+    }
+    .hero.hero-crisp .hero-guarantee-subtitle {
+      font-size: 15px; font-weight: 700; line-height: 1.3;
+      margin-top: 10px; letter-spacing: .025em; color: #fff9f4;
+    }
+    .hero.hero-crisp .hero-guarantee-note {
+      margin-top: 7px; font-size: 14px; line-height: 1.45; color: #f5ded4;
+    }
+    @media (min-width:901px) {
+      .hero.hero-crisp .hero-badge { top:10.5%; font-size:1.20vw; }
+      .hero.hero-crisp h1 { top:17%; font-size:3.62vw; line-height:1.08; }
+      .hero.hero-crisp p { top:38%; font-size:1.13vw; line-height:1.42; }
+      .hero.hero-crisp .hero-guarantee {
+        position:absolute; left:8.65%; top:48.5%; width:47%; margin:0;
+        padding-left:.85vw; border-left-width:2px;
+      }
+      .hero.hero-crisp .hero-guarantee-title { font-size:2.20vw; line-height:1.02; }
+      .hero.hero-crisp .hero-guarantee-subtitle { margin-top:.40vw; font-size:1.13vw; line-height:1.25; }
+      .hero.hero-crisp .hero-guarantee-note { margin-top:.25vw; font-size:1.02vw; line-height:1.3; }
+      .hero.hero-crisp .hero-inner .buttons { top:76.8%; height:9.5%; }
+    }
+    @media (max-width:900px) {
+      .hero.hero-crisp p { margin-bottom:0; }
+      .hero.hero-crisp .hero-guarantee { max-width:620px; }
+    }
+
   </style>
 </head>
 
@@ -610,6 +648,11 @@ a.product-card:hover {
       <div class="hero-badge">LIGHTER WHOLESALE · OEM · GLOBAL SUPPLY</div>
       <h1>Wholesale Lighters for<span class="hero-desktop-break"><br></span> Global Markets.</h1>
       <p>FLYSEA GLOBAL INC. specializes in open flame lighters, jet flame lighters<span class="hero-desktop-break"><br></span> and torch lighters for wholesale, distribution and OEM customization.</p>
+      <div class="hero-guarantee" aria-label="Our wholesale price guarantee">
+        <div class="hero-guarantee-title">LOWEST PRICE<br>GUARANTEED</div>
+        <div class="hero-guarantee-subtitle">PREMIUM QUALITY. BETTER MARGINS.</div>
+        <div class="hero-guarantee-note">Find a lower qualifying wholesale price? We'll match it.</div>
+      </div>
       <div class="buttons">
         <a class="btn btn-primary" href="#products">View Lighters <span aria-hidden="true">›</span></a>
         <a class="btn btn-outline" href="/quote.html">Request a Quote <span aria-hidden="true">›</span></a>
