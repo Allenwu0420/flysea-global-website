@@ -493,6 +493,47 @@ a.product-card:hover {
     #flysea-social .fg-social-action { font-weight:700; color:#11274b; font-size:13px; margin-top:5px; }
     @media(max-width:600px) { #flysea-social .fg-social-grid { grid-template-columns:1fr; } #flysea-social { padding:30px 16px; margin:24px 12px; } }
 
+  
+    /* Burgundy homepage showcase — original product photography */
+    .hero {
+      position: relative; isolation: isolate; overflow: hidden;
+      min-height: clamp(540px, 78vh, 820px);
+      padding: 0; display: flex; align-items: center;
+      background: radial-gradient(ellipse at 90% 12%, #ab1525 0%, transparent 52%),
+                  radial-gradient(ellipse at 78% 95%, #824737 0%, transparent 42%),
+                  linear-gradient(108deg, #26090c 0%, #49090e 48%, #650a13 100%);
+      color: #fff9f4;
+    }
+    .hero-ribbons { position:absolute; inset:0; width:100%; height:100%; z-index:-1; pointer-events:none; }
+    .hero .hero-inner {
+      max-width: 1520px; width: 100%; margin: 0 auto;
+      padding: 65px clamp(28px, 6vw, 115px);
+      display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr);
+      align-items: center; gap: clamp(12px, 2vw, 36px);
+    }
+    .hero .hero-copy { position:relative; z-index:1; min-width:0; }
+    .hero .hero-badge { color:#f5dbba; font-size:clamp(11px, 1vw, 15px); letter-spacing:1.3px; font-weight:600; margin-bottom:18px; }
+    .hero h1 { font-size:clamp(37px, 4.4vw, 70px); color:#fff9f4; line-height:1.08; max-width:750px; letter-spacing:-1.5px; margin-bottom:24px; text-wrap:balance; }
+    .hero p { color:#f9ede8; font-size:clamp(16px, 1.35vw, 20px); max-width:640px; margin-bottom:32px; }
+    .hero .btn { padding:15px 24px; border-radius:8px; }
+    .hero .btn-primary { color:#641019; background:linear-gradient(120deg,#ffe8ba,#cfa066); border:1px solid #e8c28a; }
+    .hero .btn-outline { color:#fff9f4; border:1px solid #d8b182; background:rgba(40,8,10,.18); }
+    .hero .btn:focus-visible { outline:3px solid #ffe7bb; outline-offset:4px; }
+    .hero-product-stage { display:block; width:100%; height:auto; overflow:visible; }
+    @media(max-width:900px) {
+      .hero { min-height:0; }
+      .hero .hero-inner { padding:56px 28px 22px; grid-template-columns:1fr; gap:8px; max-width:720px; }
+      .hero .hero-product-stage { width:min(100%,580px); margin:0 auto; }
+      .hero h1 { max-width:650px; font-size:clamp(38px, 7vw, 57px); }
+    }
+    @media(max-width:480px) {
+      .hero .hero-inner { padding:44px 20px 16px; }
+      .hero h1 { font-size:clamp(33px, 8.7vw, 42px); letter-spacing:-.8px; }
+      .hero .btn { padding:12px 15px; font-size:14px; }
+      .hero p { font-size:16px; margin-bottom:24px; }
+      .hero .hero-badge { letter-spacing:.8px; }
+    }
+
   </style>
 </head>
 
@@ -512,7 +553,21 @@ a.product-card:hover {
 </header>
 
 <section class="hero">
+  <svg class="hero-ribbons" viewBox="0 0 1600 760" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="fg-ribbon-red" x1="0" y1="1" x2="1" y2="0">
+      <stop stop-color="#46070d" stop-opacity=".1"/><stop offset=".62" stop-color="#a71120" stop-opacity=".65"/><stop offset="1" stop-color="#ea3447" stop-opacity=".85"/>
+    </linearGradient>
+    <linearGradient id="fg-ribbon-gold"><stop stop-color="#b48750" stop-opacity="0"/><stop offset=".6" stop-color="#e5b776" stop-opacity=".75"/><stop offset="1" stop-color="#ffe4b1"/></linearGradient>
+    <linearGradient id="fg-bottom-red"><stop stop-color="#610812"/><stop offset=".4" stop-color="#bb1628"/><stop offset="1" stop-color="#38060b"/></linearGradient>
+  </defs>
+  <path d="M1600 0 H1480 C1300 135 1150 95 990 170 S670 430 0 490 L0 680 C730 670 1290 455 1600 255Z" fill="url(#fg-ribbon-red)"/>
+  <path d="M1480 0 C1300 135 1150 95 990 170 S670 430 0 490" fill="none" stroke="url(#fg-ribbon-gold)" stroke-width="2"/>
+  <path d="M0 650 C240 755 410 725 690 760 H0Z" fill="url(#fg-bottom-red)" opacity=".85"/>
+  <path d="M0 650 C240 755 410 725 690 760" fill="none" stroke="#d6a86f" stroke-opacity=".85" stroke-width="2"/>
+</svg>
   <div class="hero-inner">
+    <div class="hero-copy">
     <div class="hero-badge">
       LIGHTER WHOLESALE · OEM · GLOBAL SUPPLY
     </div>
@@ -533,6 +588,36 @@ a.product-card:hover {
         Request a Quote
       </a>
     </div>
+    </div>
+    <svg class="hero-product-stage" viewBox="0 0 740 600" role="img" aria-labelledby="fg-hero-products-title">
+  <title id="fg-hero-products-title">Rose-gold cigar lighter and rose-gold wood-grain torch lighter</title>
+  <defs>
+    <linearGradient id="fg-podium-side">
+      <stop stop-color="#49302a"/><stop offset=".10" stop-color="#a77d6a"/><stop offset=".24" stop-color="#e7bfab"/><stop offset=".40" stop-color="#987062"/><stop offset=".57" stop-color="#f3d5c4"/><stop offset=".75" stop-color="#b18a77"/><stop offset=".94" stop-color="#5a3b34"/><stop offset="1" stop-color="#2d1b19"/>
+    </linearGradient>
+    <linearGradient id="fg-podium-top" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#f4d9c9"/><stop offset=".45" stop-color="#ae8271"/><stop offset="1" stop-color="#6e4238"/></linearGradient>
+    <radialGradient id="fg-floor-glow"><stop stop-color="#dc9a73" stop-opacity=".18"/><stop offset="1" stop-color="#dc9a73" stop-opacity="0"/></radialGradient>
+    <filter id="fg-stage-shadow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="15"/></filter>
+    <filter id="fg-product-shadow" x="-50%" y="-40%" width="200%" height="190%"><feDropShadow dx="6" dy="8" stdDeviation="8" flood-color="#17080a" flood-opacity=".5"/></filter>
+    <clipPath id="fg-cigar-cut" clipPathUnits="userSpaceOnUse"><path d="M448 247 Q449 232 474 231 L677 231 Q717 232 723 247 Q746 250 746 267 L746 306 Q746 315 738 315 L737 347 Q748 338 767 342 Q780 335 788 346 Q809 340 821 350 Q839 345 852 359 Q868 352 883 367 Q899 365 916 379 Q941 389 942 402 L940 432 Q939 439 924 440 L923 527 L945 529 Q960 530 962 544 L969 566 Q975 581 992 597 Q999 603 999 619 L996 668 Q1001 671 999 688 L984 1514 Q983 1538 960 1557 Q941 1575 914 1581 L453 1581 Q428 1579 410 1564 Q389 1547 390 1525 L383 680 L383 615 Q383 601 394 583 Q403 566 405 545 Q405 531 420 530 L429 529 L429 499 Q417 485 387 465 Q369 453 369 436 L367 321 Q365 316 366 305 L368 294 Q368 276 387 266 Q410 254 429 251 Q438 247 448 247Z"/></clipPath>
+    <clipPath id="fg-wood-cut" clipPathUnits="userSpaceOnUse"><path d="M170 228 Q178 225 194 230 L431 297 Q444 290 456 294 L476 300 L738 374 Q740 356 749 352 Q755 348 767 354 L814 366 Q828 369 831 380 Q840 384 837 400 L920 425 Q939 432 942 453 L947 470 L1024 489 Q1036 492 1042 517 Q1051 566 1047 616 Q1045 639 1037 649 Q1030 657 1014 651 L952 633 L950 848 L943 1123 Q941 1165 918 1192 Q903 1210 893 1231 Q885 1244 866 1245 L532 1245 Q511 1243 508 1230 Q503 1215 488 1203 Q464 1179 460 1140 L451 814 Q450 791 468 754 Q490 711 487 688 Q480 637 445 612 Q420 592 394 583 Q376 581 369 572 Q363 565 365 549 L366 535 L115 457 Q99 452 102 434 Q108 376 130 308 Q151 245 170 228Z"/></clipPath>
+  </defs>
+  <ellipse cx="375" cy="558" rx="355" ry="52" fill="url(#fg-floor-glow)"/>
+  <ellipse cx="500" cy="513" rx="183" ry="24" fill="#170609" opacity=".7" filter="url(#fg-stage-shadow)"/>
+  <path d="M345 456 H680 V497 C680 517 605 533 512.5 533 C420 533 345 517 345 497Z" fill="url(#fg-podium-side)"/>
+  <ellipse cx="512.5" cy="456" rx="167.5" ry="27" fill="url(#fg-podium-top)" stroke="#e5bca8" stroke-width="1.2"/>
+  <ellipse cx="533" cy="456" rx="98" ry="12" fill="#3a201c" opacity=".6" filter="url(#fg-stage-shadow)"/>
+  <g transform="translate(315 32.7) scale(.34)" filter="url(#fg-product-shadow)">
+    <image href="images/718-4%EF%BC%881%EF%BC%89.jpeg" width="1208" height="1384" clip-path="url(#fg-wood-cut)" />
+  </g>
+  <ellipse cx="200" cy="558" rx="172" ry="26" fill="#16070a" opacity=".8" filter="url(#fg-stage-shadow)"/>
+  <path d="M48 500 H353 V548 C353 568 285 584 200.5 584 C116 584 48 568 48 548Z" fill="url(#fg-podium-side)"/>
+  <ellipse cx="200.5" cy="500" rx="152.5" ry="27" fill="url(#fg-podium-top)" stroke="#efcdbb" stroke-width="1.2"/>
+  <ellipse cx="200" cy="500" rx="105" ry="13" fill="#42231c" opacity=".7" filter="url(#fg-stage-shadow)"/>
+  <g transform="translate(-5 25.7) scale(.30)" filter="url(#fg-product-shadow)">
+    <image href="images/393-11.jpeg" width="1344" height="1677" clip-path="url(#fg-cigar-cut)" />
+  </g>
+</svg>
   </div>
 </section>
 
