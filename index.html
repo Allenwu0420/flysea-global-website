@@ -557,6 +557,31 @@ a.product-card:hover {
       .hero-reference-mobile-photo { display:block; width:min(100%,580px); aspect-ratio:1.06; margin:8px auto 0; background:url('images/flysea-reference-hero.webp') right center / 232% 100% no-repeat; }
     }
 
+  
+    /* Crisp native hero typography; original full-resolution photography retained. */
+    .hero.hero-crisp { position:relative; }
+    .hero-crisp .hero-reference-frame { overflow:hidden; }
+    .hero-crisp .hero-clean-patch { display:block; position:absolute; left:6.6124%; top:16.2907%; width:49.8474%; height:63.9098%; pointer-events:none; mask-image:linear-gradient(to right,transparent,#000 3%,#000 97%,transparent),linear-gradient(to bottom,transparent,#000 3%,#000 97%,transparent); mask-composite:intersect; }
+    .hero-crisp .hero-desktop-break { display:none; }
+    .hero-crisp .hero-reference-mobile-photo { background-image:url('images/flysea-reference-hero.webp?v=2170ee5'); }
+    @media(min-width:901px) {
+      .hero.hero-crisp .hero-inner { position:absolute; inset:0; width:100%; height:100%; max-width:none; margin:0; padding:0; display:block; overflow:visible; clip:auto; white-space:normal; }
+      .hero.hero-crisp .hero-copy { position:absolute; inset:0; width:100%; height:100%; }
+      .hero.hero-crisp .hero-desktop-break { display:inline; }
+      .hero.hero-crisp .hero-badge { position:absolute; left:8.65%; top:19.1%; margin:0; font-size:1.32vw; letter-spacing:0; line-height:1.3; color:#fff; font-weight:400; white-space:nowrap; }
+      .hero.hero-crisp h1 { position:absolute; left:8.55%; top:26.2%; width:49%; max-width:none; font-size:4.12vw; letter-spacing:-.055vw; line-height:1.11; margin:0; text-wrap:initial; color:#fff; }
+      .hero.hero-crisp p { position:absolute; left:8.65%; top:52.25%; width:49%; max-width:none; margin:0; font-size:1.31vw; line-height:1.53; color:#fff; }
+      .hero.hero-crisp .hero-inner .buttons { position:absolute; display:flex; flex-wrap:nowrap; align-items:stretch; left:8.65%; top:67.65%; height:9.5%; width:29.2%; gap:5.3%; margin:0; }
+      .hero.hero-crisp .buttons .btn { display:flex; justify-content:center; align-items:center; gap:.45em; padding:0; border-radius:.65vw; font-size:1.31vw; line-height:1; white-space:nowrap; }
+      .hero.hero-crisp .buttons .btn-primary { flex:0 0 45%; background:linear-gradient(120deg,#ffe6b0,#d0a167); color:#790b10; }
+      .hero.hero-crisp .buttons .btn-outline { flex:1; background:#380509b0; border:1px solid #f2d6ad; color:#fff; }
+      .hero.hero-crisp .buttons .btn span { font-size:1.5em; font-weight:400; line-height:1; }
+    }
+    @media(max-width:900px) {
+      .hero.hero-crisp .hero-inner { padding-bottom:0; }
+      .hero.hero-crisp .hero-reference-mobile-photo { background-image:url('images/flysea-reference-hero.webp?v=2170ee5'); }
+    }
+
   </style>
 </head>
 
@@ -575,34 +600,20 @@ a.product-card:hover {
   </nav>
 </header>
 
-<section class="hero hero-reference" aria-label="FLYSEA GLOBAL wholesale lighters">
-  <div class="hero-reference-frame">
-    <img class="hero-reference-image" src="images/flysea-reference-hero.webp" width="900" height="366" alt="" fetchpriority="high" decoding="async">
-    <a class="hero-reference-link hero-reference-products" href="#products"><span>View Lighters</span></a>
-    <a class="hero-reference-link hero-reference-quote" href="/quote.html"><span>Request a Quote</span></a>
+<section class="hero hero-reference hero-crisp" aria-label="FLYSEA GLOBAL wholesale lighters">
+  <div class="hero-reference-frame" aria-hidden="true">
+    <img class="hero-reference-image" src="images/flysea-reference-hero.webp?v=2170ee5" width="1967" height="799" alt="" fetchpriority="high" decoding="async">
+    <img class="hero-clean-patch" src="data:image/webp;base64,UklGRvAEAABXRUJQVlA4IOQEAACQLgCdASrqAf8APmEwlEikI6GhIJ34WIAMCWlu+F6kWVsDG6w+/9qYh40Y0+3//WW+91pov99aADUmLtnFY0H1gXEwIgpy5cuXPR4lhsStLuGukOsnA2W2WaCt8jRC9sp+8z0fWAbHz3t4cXrpCYAdxoq9A4ZeLtwLpcuoZexixdBhn9cWR3mBEWR1Ge7iFKWBS4l5nQU3/0G4/hac8aP6vtWB9nNLu6ogXEwAgcO7qlO/xltX//9dsHxj8tEvulF+gFxKYf2p6X5G9ZAoCjzD7W1LEFhJr1A3btIQAljQgEnacuF9WxZyvxvloTf2lXVeL+QDJZ2xwSVGAqLepKEG9+WMdnx5M4YjhRoy1umOArAamoy+W1KFq/wojQx5vjukJgb28By5fcLaJD7tZK7yIHVOfGKJKhWMqltCAsA8Sk/Yv+hI1t1+XwQYGH8Wlu92JaK0jKY0dAyFlTX4UldRChTD+gfgeO6TLz+h8QF/1LhJeyFDY9OgJ+N7hQAA/vYtfkahicv+zn4TfX55o8nNqehYbRVPQVWdJ1wHkQgCWYhnMfzy9T4QCynXkJiNgn+m4BpH2W2zlSj60hqtwcpZZMyKni1aYglDJ10CHE6r6lg4zXnIB5c/b5pv1y4NOo0DzH1wivmzr184dzKvEIRyfSZSP0fdxIkd09g30NzT7TcevLqRHw0+VYH/tt2Jo180dpkpgslH0bqQyGMyss3EZyZAjtuSZY6olaZRkgBB3FAdi0SmM6NGZGRNW55Py5pchWvNR6Vhuln+6NZKRUS62gKqkLug/Rtwf2ZDUIOkYOqIW2ahJxF/o1QgQYVBWEo+1ACxLyzk5Y5ENExlPo+d8C/cAuIgGPxPV1ntNTc6tWKN+HjunD+S9TrTM0p5vQTwgxUpsK4ei6LdI8v8wFM1YCwveGboypyVhb2Hi8umHFMRyLuuRpzeLOSG/HN8LycME99S/p+122Td5PJU8BtKh/H6LQYrcz5DiU823yLCHgfcNTVG1cEJ/sLyblrjOCMmCg0d3/K/qXTvlLbJSf8zvDGvN81QIj4g7tiM8AhFysDm4xuRiybDe6rWyYmOIOj6r3Z+Iqes5FTOkCCHYSdvSOWG9FTVTgKZpyW1wfOVUaY+9nycn8ReY84lyTlzIYwycbTML1tylZyUgumCBw8G+097mBXmO54Pqxcw7hOedPEEVDnppqQIXsEaO5XAZ4v5+YfsMCWpJ5E50Of6OfxZ+cEtw6gTRcydV8SfIIPc/NjxeUkBtuoEIX4gr9FrZpjgxuL0aYMeocbsioHzC9JpYU4zzONQ0rYRFHGHREz2dEV39pt6HheAqLqCUbRbanT3B4f9SUjglnJYN1juYZxUH9L0Dr5LypJIQdDlhFq16zwMjSACOrDpt4CUfXC2rr0UgXNRp7UIXieJ7YcNNyvppNZXjt6TUsIpnhIZjHbjax0R5MpnR2oxOq3/d698UDyiq0GX64y4xkN1mGLkfsW3lFuire+X7Xk/yVm5c54mCiFv9ELZm6VGfZLf5YhWvtgnDNVCaVpaCr0QbF1nFV57IZYUUpXvMfEMmkX3szlwBauS9j+CX+VXqXE8CbF33jsxVmIG+RhVCwUhoAGNRCNVxsgZVy2WZghfCXgHeZqgnS86xitDBDovWOZVSni5gb+eAAAA" width="490" height="255" alt="">
   </div>
   <div class="hero-inner">
     <div class="hero-copy">
-    <div class="hero-badge">
-      LIGHTER WHOLESALE · OEM · GLOBAL SUPPLY
-    </div>
-    <h1>
-      Wholesale Lighters
-      for Global Markets.
-    </h1>
-    <p>
-      FLYSEA GLOBAL INC. specializes in open flame lighters,
-      jet flame lighters and torch lighters for wholesale,
-      distribution and OEM customization.
-    </p>
-    <div class="buttons">
-      <a class="btn btn-primary" href="#products">
-        View Lighters
-      </a>
-      <a class="btn btn-outline" href="/quote.html">
-        Request a Quote
-      </a>
-    </div>
+      <div class="hero-badge">LIGHTER WHOLESALE · OEM · GLOBAL SUPPLY</div>
+      <h1>Wholesale Lighters for<span class="hero-desktop-break"><br></span> Global Markets.</h1>
+      <p>FLYSEA GLOBAL INC. specializes in open flame lighters, jet flame lighters<span class="hero-desktop-break"><br></span> and torch lighters for wholesale, distribution and OEM customization.</p>
+      <div class="buttons">
+        <a class="btn btn-primary" href="#products">View Lighters <span aria-hidden="true">›</span></a>
+        <a class="btn btn-outline" href="/quote.html">Request a Quote <span aria-hidden="true">›</span></a>
+      </div>
     </div>
     <div class="hero-reference-mobile-photo" role="img" aria-label="Rose-gold cigar and wood-grain torch lighters on metal display stands"></div>
   </div>
